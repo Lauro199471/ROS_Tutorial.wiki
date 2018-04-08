@@ -3,13 +3,10 @@
 We are going to use the I/O pins of the PI using Ubuntu and Python.
 
 # GPIO Pin Library for raspberry pi
-`sudo apt-get update`
-
-`sudo apt-get upgrade`
-
-`sudo apt-get install python-pip python-dev`
-
-`sudo pip install RPi.GPIO  `
+```BASH
+sudo apt-get update`
+sudo apt-get install python-rpi.gpio python3-rpi.gpio
+```
 
 # Pinout of the PI
 ![raspberry_pi_circuit_note_fig2](https://user-images.githubusercontent.com/13907836/38463421-709d37d2-3aaf-11e8-92d2-334dd62b3eec.jpg)
