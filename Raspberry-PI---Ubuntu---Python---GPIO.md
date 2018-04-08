@@ -35,4 +35,5 @@ time.sleep(1)
 ```
 # Run Program
 (1) Program must run in SUDO
+
 (2) sudo python <program>.py
