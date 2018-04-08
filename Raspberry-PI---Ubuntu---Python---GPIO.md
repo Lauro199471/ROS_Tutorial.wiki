@@ -13,17 +13,25 @@ sudo apt-get install python-rpi.gpio python3-rpi.gpio
 
 # Blink LED
 ```Python
+import time
 import RPi.GPIO as GPIO
 GPIO.setmode(GPIO.BOARD)
-GPIO.setup(11,GPIO.OUT)
-pwm=GPIO.PWM(11,50)
-pwm.start(5)
-for i in range(0,20)
-    desiredPosition = input("Where do you want the servo? 9-180")
-    DC = 1.0/18.0 * (desiredPosition) + 2
-    pwm.ChangeDutyCycle(DC)
-pwm.stop()
-GPIO.cleanup()
+red = 11
+GPIO.setup(red,GPIO.OUT)
+GPIO.output(red,True)
+time.sleep(1)
+GPIO.output(red,False)
+time.sleep(1)
+
+GPIO.output(red,True)
+time.sleep(1)
+GPIO.output(red,False)
+time.sleep(1)
+
+GPIO.output(red,True)
+time.sleep(1)
+GPIO.output(red,False)
+time.sleep(1)
 ```
 # Run Program
 (1) Program must run in SUDO
