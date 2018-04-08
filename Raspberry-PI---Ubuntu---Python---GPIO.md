@@ -4,7 +4,7 @@ We are going to use the I/O pins of the PI using Ubuntu and Python.
 
 # GPIO Pin Library for raspberry pi
 ```BASH
-sudo apt-get update`
+sudo apt-get update
 sudo apt-get install python-rpi.gpio python3-rpi.gpio
 ```
 
